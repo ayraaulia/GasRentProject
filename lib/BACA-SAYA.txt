@@ -1,0 +1,10 @@
+Folder ini berisi driver JDBC (file .jar) agar Java bisa terhubung ke database.
+
+Yang sudah disertakan : mariadb-java-client-2.7.6.jar
+  -> cocok untuk MariaDB bawaan XAMPP dan sudah dites dengan proyek ini.
+
+Kalau praktikum mewajibkan "MySQL Connector/J":
+  1. Download dari https://dev.mysql.com/downloads/connector/j/  (pilih "Platform Independent", ZIP)
+  2. Ekstrak, salin mysql-connector-j-x.x.x.jar ke folder ini
+  3. Hapus mariadb-java-client-2.7.6.jar
+  Kode tidak perlu diubah karena URL koneksinya sudah memakai jdbc:mysql://
