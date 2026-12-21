@@ -3,6 +3,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "LoginFrame",
+            "request": "launch",
+            "mainClass": "gasrent.ui.LoginFrame",
+            "projectName": "GasRentProject_22141ae1"
+        },
+        {
+            "type": "java",
             "name": "GasRent",
             "request": "launch",
             "mainClass": "gasrent.Main",
