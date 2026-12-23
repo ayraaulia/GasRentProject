@@ -1,7 +1,3 @@
--- ============================================================
---  GasRent - skema database dan data awal
---  Cara pakai: XAMPP > Start MySQL > phpMyAdmin > Import file ini
--- ============================================================
 CREATE DATABASE IF NOT EXISTS gasrent CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 USE gasrent;
 

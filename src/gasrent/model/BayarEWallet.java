@@ -1,5 +1,5 @@
 package gasrent.model;
-
+// IMPLEMENTS: BayarEWallet implements Pembayaran
 import gasrent.util.Util;
 
 public class BayarEWallet implements Pembayaran {

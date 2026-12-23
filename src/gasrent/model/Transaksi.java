@@ -1,7 +1,6 @@
 package gasrent.model;
 
 import gasrent.util.Util;
-
 import java.time.LocalDateTime;
 
 /** Satu transaksi sewa: menyimpan data sewa, menghitung sisa waktu (countdown), denda, dan struk. */

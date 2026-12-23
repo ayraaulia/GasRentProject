@@ -1,5 +1,5 @@
 package gasrent.model;
-
+// IMPLEMENTS: BayarTransfer implements Pembayaran
 import gasrent.util.Util;
 
 public class BayarTransfer implements Pembayaran {
